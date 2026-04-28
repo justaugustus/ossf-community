@@ -1,0 +1,7 @@
+# Test-generated output
+generator/generated/*/
+generator/generated/*.yaml
+generator/generated/*.md
+generator/testdata/generated/*/
+generator/testdata/generated/*.yaml
+generator/testdata/generated/*.md

@@ -1,0 +1,35 @@
+working_groups:
+  - dir: wg-foo
+    name: Foo
+    label: foo
+    lifecycle_stage: graduated
+    repository: github.com/ossf/wg-foo
+    leadership:
+      chairs: []
+    contact: {}
+projects:
+  - dir: project-bar
+    name: Bar
+    label: bar
+    lifecycle_stage: incubating
+    reports_to: wg-foo
+    repository: github.com/ossf/bar
+    leadership:
+      chairs: []
+    contact: {}
+sigs:
+  - dir: sig-baz
+    name: Baz
+    label: baz
+    reports_to: wg-foo
+    repository: github.com/ossf/baz
+    leadership:
+      chairs: []
+    contact: {}
+committees:
+  - dir: committee-qux
+    name: Qux
+    label: qux
+    leadership:
+      chairs: []
+    contact: {}
