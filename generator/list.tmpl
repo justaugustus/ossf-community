@@ -1,0 +1,43 @@
+---
+title: Community Groups
+description: |
+  A list of our community groups: Working Groups, Projects, Special Interest Groups, and Committees.
+---
+
+{{ template "header" }}
+
+The OpenSSF community is organized into Working Groups, Projects, Special Interest Groups (SIGs), and Committees.
+
+Each group's material is in its subdirectory in this project.
+
+### Working Groups
+
+| Name | Status | Chairs | Contact | Meetings |
+|------|--------|--------|---------|----------|
+{{- range .WorkingGroups}}
+|[{{.Name}}]({{.Dir}}/README.md)|{{lifecycleEmoji .LifecycleStage}}|{{range .Leadership.Chairs}}* [{{.Name}}](https://github.com/{{.GitHub}}){{if .Company}}, {{.Company}}{{end}}<br>{{end}}|{{ if .Contact.Slack }}* [Slack](https://openssf.slack.com/messages/{{.Contact.Slack}})<br>{{ end }}{{ if .Contact.MailingList }}* [Mailing List]({{.Contact.MailingList}}){{ end }}|{{range .Meetings}}* {{.Description}}: [{{.Day}}s at {{.Time}} {{.TZ}} ({{.Frequency}})]({{.URL}})<br>{{end}}
+{{- end }}
+
+### Projects
+
+| Name | Status | Reports To | Repository |
+|------|--------|------------|------------|
+{{- range .Projects}}
+|[{{.Name}}]({{.Dir}}/README.md)|{{lifecycleEmoji .LifecycleStage}}|{{if eq .ReportsTo "tac"}}TAC{{else}}{{.ReportsTo}}{{end}}|{{ if .Repository }}[{{.Repository}}](https://{{.Repository}}){{ end }}
+{{- end }}
+
+### Special Interest Groups
+
+| Name | Reports To | Contact |
+|------|------------|---------|
+{{- range .SIGs}}
+|[{{.Name}}]({{.Dir}}/README.md)|{{.ReportsTo}}|{{ if .Contact.Slack }}* [Slack](https://openssf.slack.com/messages/{{.Contact.Slack}})<br>{{ end }}{{ if .Contact.MailingList }}* [Mailing List]({{.Contact.MailingList}}){{ end }}
+{{- end }}
+
+### Committees
+
+| Name | Members | Contact |
+|------|---------|---------|
+{{- range .Committees}}
+|[{{.Name}}]({{.Dir}}/README.md)|{{range .Leadership.Chairs}}* [{{.Name}}](https://github.com/{{.GitHub}}){{if .Company}}, {{.Company}}{{end}}<br>{{end}}|{{ if .Contact.Slack }}* [Slack](https://openssf.slack.com/messages/{{.Contact.Slack}})<br>{{ end }}{{ if .Contact.MailingList }}* [Mailing List]({{.Contact.MailingList}})<br>{{ end }}{{ if .Contact.PrivateMailingList }}* [Private Mailing List]({{.Contact.PrivateMailingList}}){{ end }}
+{{- end }}

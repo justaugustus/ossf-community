@@ -1,0 +1,528 @@
+working_groups:
+  - dir: wg-ai-ml-security
+    name: AI ML Security
+    mission_statement: >
+      The AI/ML Security Working Group focuses on identifying and addressing security challenges unique to artificial intelligence and machine learning systems in the open source ecosystem.
+
+    label: ai-ml-security
+    lifecycle_stage: incubating
+    repository: github.com/ossf/ai-ml-security
+    staff_contact: Jeff Diecks
+    leadership:
+      chairs: []
+    contact: {}
+  - dir: wg-bear
+    name: BEAR
+    mission_statement: >
+      The BEAR (Belonging, Empowerment, Allyship, Representation) Working Group focuses on improving diversity, equity, and inclusion across the open source security community.
+
+    label: bear
+    lifecycle_stage: incubating
+    repository: github.com/ossf/wg-bear
+    staff_contact: Stacey Potter
+    leadership:
+      chairs: []
+    contact: {}
+  - dir: wg-best-practices
+    name: Best Practices
+    mission_statement: >
+      The Best Practices Working Group provides open source developers with best practices, guidelines, and tools to help them create and maintain more secure software.
+
+    label: best-practices
+    lifecycle_stage: graduated
+    repository: github.com/ossf/wg-best-practices-os-developers
+    staff_contact: Jeff Diecks
+    leadership:
+      chairs: []
+    contact: {}
+  - dir: wg-global-cyber-policy
+    name: Global Cyber Policy
+    mission_statement: >
+      The Global Cyber Policy Working Group engages with global cybersecurity policy developments that affect open source software security.
+
+    label: global-cyber-policy
+    lifecycle_stage: sandbox
+    repository: github.com/ossf/wg-globalcyberpolicy
+    staff_contact: Jeff Diecks
+    leadership:
+      chairs: []
+    contact: {}
+  - dir: wg-orbit
+    name: ORBIT
+    mission_statement: >
+      The ORBIT (Open Resources for Baselines, Interoperability, Tooling) Working Group focuses on developing open resources, baselines, and tooling for improving software security.
+
+    label: orbit
+    lifecycle_stage: sandbox
+    repository: github.com/ossf/wg-orbit
+    staff_contact: Jeff Diecks
+    leadership:
+      chairs: []
+    contact: {}
+  - dir: wg-securing-critical-projects
+    name: Securing Critical Projects
+    mission_statement: >
+      The Securing Critical Projects Working Group worked to identify and help secure critical open source projects.
+
+    label: securing-critical-projects
+    lifecycle_stage: archived
+    repository: github.com/ossf/wg-securing-critical-projects
+    staff_contact: Kris Borchers
+    leadership:
+      chairs: []
+    contact: {}
+  - dir: wg-securing-software-repos
+    name: Securing Software Repos
+    mission_statement: >
+      The Securing Software Repositories Working Group works to improve the security of software repositories and package managers that are critical to the open source ecosystem.
+
+    label: securing-software-repos
+    lifecycle_stage: graduated
+    repository: github.com/ossf/wg-securing-software-repos
+    staff_contact: Kris Borchers
+    leadership:
+      chairs: []
+    contact: {}
+  - dir: wg-security-tooling
+    name: Security Tooling
+    mission_statement: >
+      The Security Tooling Working Group focuses on improving the availability and quality of security tools for open source developers.
+
+    label: security-tooling
+    lifecycle_stage: graduated
+    repository: github.com/ossf/wg-security-tooling
+    staff_contact: Jeff Diecks
+    leadership:
+      chairs: []
+    contact: {}
+  - dir: wg-supply-chain-integrity
+    name: Supply Chain Integrity
+    mission_statement: >
+      The Supply Chain Integrity Working Group works to address threats to the open source software supply chain by developing frameworks, specifications, and tools to ensure supply chain integrity.
+
+    label: supply-chain-integrity
+    lifecycle_stage: incubating
+    repository: github.com/ossf/wg-supply-chain-integrity
+    staff_contact: Kris Borchers
+    leadership:
+      chairs: []
+    contact: {}
+  - dir: wg-vulnerability-disclosures
+    name: Vulnerability Disclosures
+    mission_statement: >
+      The Vulnerability Disclosures Working Group works to improve the overall security of the open source ecosystem by helping to mature and advocate for vulnerability reporting and communication.
+
+    label: vulnerability-disclosures
+    lifecycle_stage: graduated
+    repository: github.com/ossf/wg-vulnerability-disclosures
+    staff_contact: Jeff Diecks
+    leadership:
+      chairs: []
+    contact: {}
+projects:
+  - dir: project-best-practices-badge
+    name: Best Practices Badge
+    mission_statement: >
+      The Best Practices Badge (formerly CII Best Practices) identifies best practices for free/libre and open source software and implements a badging system to encourage projects to follow those practices.
+
+    label: best-practices-badge
+    lifecycle_stage: graduated
+    reports_to: wg-best-practices
+    repository: github.com/coreinfrastructure/best-practices-badge
+    website: bestpractices.dev
+    leadership:
+      chairs: []
+    contact: {}
+  - dir: project-bomctl
+    name: Bomctl
+    mission_statement: >
+      Bomctl is a tool for managing and manipulating Software Bills of Materials (SBOMs) across different formats and storage mechanisms.
+
+    label: bomctl
+    lifecycle_stage: sandbox
+    reports_to: wg-security-tooling
+    repository: github.com/bomctl/bomctl
+    leadership:
+      chairs: []
+    contact: {}
+  - dir: project-criticality-score
+    name: Criticality Score
+    mission_statement: >
+      The Criticality Score project defines and implements a scoring methodology to determine how critical an open source project is to the broader ecosystem.
+
+    label: criticality-score
+    reports_to: wg-vulnerability-disclosures
+    repository: github.com/ossf/criticality_score
+    leadership:
+      chairs: []
+    contact: {}
+  - dir: project-fuzz-introspector
+    name: Fuzz Introspector
+    mission_statement: >
+      Fuzz Introspector is a tool to help fuzzer developers understand and improve the code coverage and effectiveness of their fuzzers.
+
+    label: fuzz-introspector
+    reports_to: wg-security-tooling
+    repository: github.com/ossf/fuzz-introspector
+    leadership:
+      chairs: []
+    contact: {}
+  - dir: project-gittuf
+    name: gittuf
+    mission_statement: >
+      gittuf provides a security layer for Git repositories, enabling repository owners to set and enforce policies for repository operations.
+
+    label: gittuf
+    lifecycle_stage: incubating
+    reports_to: wg-supply-chain-integrity
+    repository: github.com/gittuf/gittuf
+    website: gittuf.dev
+    leadership:
+      chairs: []
+    contact: {}
+  - dir: project-guac
+    name: GUAC
+    mission_statement: >
+      GUAC (Graph for Understanding Artifact Composition) aggregates software security metadata into a high-fidelity graph database to enable understanding of software supply chain risks.
+
+    label: guac
+    lifecycle_stage: incubating
+    reports_to: wg-supply-chain-integrity
+    repository: github.com/guacsec/guac
+    website: guac.sh
+    leadership:
+      chairs: []
+    contact: {}
+  - dir: project-malicious-packages
+    name: Malicious Packages
+    mission_statement: >
+      The Malicious Packages project collects and publishes reports of malicious packages discovered in open source package ecosystems.
+
+    label: malicious-packages
+    lifecycle_stage: sandbox
+    reports_to: wg-securing-software-repos
+    repository: github.com/ossf/malicious-packages
+    leadership:
+      chairs: []
+    contact: {}
+  - dir: project-minder
+    name: Minder
+    mission_statement: >
+      Minder is a platform that helps development teams and open source communities build more secure software by proactively monitoring and enforcing security best practices.
+
+    label: minder
+    lifecycle_stage: sandbox
+    reports_to: wg-orbit
+    repository: github.com/mindersec/minder
+    website: mindersec.dev
+    leadership:
+      chairs: []
+    contact: {}
+  - dir: project-model-signing
+    name: Model Signing
+    mission_statement: >
+      The Model Signing project enables signing and verification of machine learning models to ensure their integrity and provenance.
+
+    label: model-signing
+    lifecycle_stage: sandbox
+    reports_to: wg-ai-ml-security
+    repository: github.com/sigstore/model-transparency
+    leadership:
+      chairs: []
+    contact: {}
+  - dir: project-openvex
+    name: OpenVEX
+    mission_statement: >
+      OpenVEX is an implementation of the Vulnerability Exploitability eXchange (VEX) specification, enabling automated communication about the exploitability of vulnerabilities.
+
+    label: openvex
+    lifecycle_stage: sandbox
+    reports_to: wg-vulnerability-disclosures
+    repository: github.com/openvex
+    leadership:
+      chairs: []
+    contact: {}
+  - dir: project-osv-schema
+    name: OSV Schema
+    mission_statement: >
+      The OSV Schema defines a human and machine-readable format for communicating information about vulnerabilities in open source packages.
+
+    label: osv-schema
+    reports_to: wg-vulnerability-disclosures
+    repository: github.com/ossf/osv-schema
+    website: ossf.github.io/osv-schema
+    leadership:
+      chairs: []
+    contact: {}
+  - dir: project-package-analysis
+    name: Package Analysis
+    mission_statement: >
+      The Package Analysis project analyzes packages published to open source repositories to identify malicious behavior.
+
+    label: package-analysis
+    reports_to: wg-securing-software-repos
+    repository: github.com/ossf/package-analysis
+    leadership:
+      chairs: []
+    contact: {}
+  - dir: project-protobom
+    name: Protobom
+    mission_statement: >
+      Protobom is a library and tool for working with Software Bills of Materials (SBOMs) in a protocol buffer-based format, enabling efficient SBOM processing.
+
+    label: protobom
+    lifecycle_stage: sandbox
+    reports_to: wg-security-tooling
+    repository: github.com/protobom/protobom
+    leadership:
+      chairs: []
+    contact: {}
+  - dir: project-repository-service-for-tuf
+    name: Repository Service for TUF
+    mission_statement: >
+      The Repository Service for TUF provides a service for managing TUF (The Update Framework) repositories, enabling secure software update distribution.
+
+    label: repository-service-for-tuf
+    lifecycle_stage: incubating
+    reports_to: wg-securing-software-repos
+    repository: github.com/repository-service-tuf/repository-service-tuf
+    website: repository-service-tuf.readthedocs.io
+    leadership:
+      chairs: []
+    contact: {}
+  - dir: project-s2c2f
+    name: S2C2F
+    mission_statement: >
+      The Secure Supply Chain Consumption Framework (S2C2F) provides a framework for securely consuming open source software dependencies.
+
+    label: s2c2f
+    lifecycle_stage: incubating
+    reports_to: wg-supply-chain-integrity
+    repository: github.com/ossf/s2c2f
+    leadership:
+      chairs: []
+    contact: {}
+  - dir: project-safe-framework
+    name: SAFE Framework
+    mission_statement: >
+      The SAFE Framework provides security controls for Model Context Protocol (MCP) implementations.
+
+    label: safe-framework
+    lifecycle_stage: sandbox
+    reports_to: wg-ai-ml-security
+    repository: github.com/SAFE-MCP/safe-mcp
+    leadership:
+      chairs: []
+    contact: {}
+  - dir: project-sbomit
+    name: SBOMit
+    mission_statement: >
+      SBOMit provides attestation and verification tooling for Software Bills of Materials (SBOMs) to improve supply chain transparency.
+
+    label: sbomit
+    lifecycle_stage: sandbox
+    reports_to: wg-security-tooling
+    repository: github.com/sbomit
+    leadership:
+      chairs: []
+    contact: {}
+  - dir: project-scorecard
+    name: Scorecard
+    mission_statement: >
+      Scorecard assesses open source projects for security risks through a series of automated checks, helping users make informed decisions about the security posture of their dependencies.
+
+    label: scorecard
+    lifecycle_stage: incubating
+    reports_to: wg-best-practices
+    repository: github.com/ossf/scorecard
+    website: securityscorecards.dev
+    leadership:
+      chairs: []
+    contact: {}
+  - dir: project-security-insights-spec
+    name: Security Insights Spec
+    mission_statement: >
+      The Security Insights Specification defines a machine-readable format for communicating security information about open source projects.
+
+    label: security-insights-spec
+    reports_to: wg-orbit
+    repository: github.com/ossf/security-insights-spec
+    leadership:
+      chairs: []
+    contact: {}
+  - dir: project-sigstore
+    name: Sigstore
+    mission_statement: >
+      Sigstore provides a new standard for signing, verifying, and protecting software, making it easy for developers to sign their software artifacts and for consumers to verify those signatures.
+
+    label: sigstore
+    lifecycle_stage: graduated
+    reports_to: tac
+    repository: github.com/sigstore
+    website: sigstore.dev
+    leadership:
+      chairs: []
+    contact: {}
+  - dir: project-slsa
+    name: SLSA
+    mission_statement: >
+      SLSA (Supply-chain Levels for Software Artifacts) is a security framework providing a check-list of standards and controls to prevent tampering, improve integrity, and secure packages and infrastructure.
+
+    label: slsa
+    lifecycle_stage: graduated
+    reports_to: wg-supply-chain-integrity
+    repository: github.com/slsa-framework/slsa
+    website: slsa.dev
+    leadership:
+      chairs: []
+    contact: {}
+  - dir: project-zarf
+    name: Zarf
+    mission_statement: >
+      Zarf enables continuous software delivery to disconnected and air-gapped environments, simplifying the deployment of applications in secure and resource-constrained settings.
+
+    label: zarf
+    lifecycle_stage: sandbox
+    reports_to: wg-supply-chain-integrity
+    repository: github.com/zarf-dev/zarf
+    website: zarf.dev
+    leadership:
+      chairs: []
+    contact: {}
+sigs:
+  - dir: sig-c-cpp-compiler-options
+    name: C CPP Compiler Options
+    mission_statement: >
+      The C/C++ Compiler Options SIG documents and recommends compiler options that improve the security of C and C++ software.
+
+    label: c-cpp-compiler-options
+    reports_to: wg-best-practices
+    repository: github.com/ossf/wg-best-practices-os-developers
+    leadership:
+      chairs: []
+    contact: {}
+  - dir: sig-cvd-guides
+    name: CVD Guides
+    mission_statement: >
+      The CVD Guides SIG develops and maintains guidance for coordinated vulnerability disclosure processes in open source projects.
+
+    label: cvd-guides
+    reports_to: wg-vulnerability-disclosures
+    repository: github.com/ossf/oss-vulnerability-guide
+    leadership:
+      chairs: []
+    contact: {}
+  - dir: sig-education
+    name: Education
+    mission_statement: >
+      The Education SIG develops educational materials and resources to help developers learn secure coding practices.
+
+    label: education
+    reports_to: wg-best-practices
+    repository: github.com/ossf/education
+    leadership:
+      chairs: []
+    contact: {}
+  - dir: sig-memory-safety
+    name: Memory Safety
+    mission_statement: >
+      The Memory Safety SIG promotes the adoption of memory-safe programming languages and practices to reduce vulnerabilities in open source software.
+
+    label: memory-safety
+    reports_to: wg-best-practices
+    repository: github.com/ossf/Memory-Safety
+    leadership:
+      chairs: []
+    contact: {}
+  - dir: sig-openvex
+    name: OpenVEX
+    mission_statement: >
+      The OpenVEX SIG develops the OpenVEX specification and tooling for communicating vulnerability exploitability information.
+
+    label: openvex
+    reports_to: wg-vulnerability-disclosures
+    repository: github.com/ossf/OpenVEX
+    leadership:
+      chairs: []
+    contact: {}
+  - dir: sig-oss-fuzzing
+    name: OSS Fuzzing
+    mission_statement: >
+      The OSS Fuzzing SIG promotes and supports fuzz testing of open source software to discover vulnerabilities before they can be exploited.
+
+    label: oss-fuzzing
+    reports_to: wg-security-tooling
+    repository: github.com/ossf/wg-security-tooling
+    leadership:
+      chairs: []
+    contact: {}
+  - dir: sig-python-hardening
+    name: Python Hardening
+    mission_statement: >
+      The Python Hardening SIG focuses on identifying and promoting security hardening techniques for Python applications and packages.
+
+    label: python-hardening
+    reports_to: wg-best-practices
+    repository: github.com/ossf/wg-best-practices-os-developers
+    leadership:
+      chairs: []
+    contact: {}
+  - dir: sig-sbom-everywhere
+    name: SBOM Everywhere
+    mission_statement: >
+      The SBOM Everywhere SIG works to advance the creation, distribution, and consumption of Software Bills of Materials across the open source ecosystem.
+
+    label: sbom-everywhere
+    reports_to: wg-security-tooling
+    repository: github.com/ossf/sbom-everywhere
+    leadership:
+      chairs: []
+    contact: {}
+  - dir: sig-security-baseline
+    name: Security Baseline
+    mission_statement: >
+      The Security Baseline SIG works on defining security baselines for open source projects to help establish minimum security standards.
+
+    label: security-baseline
+    reports_to: wg-orbit
+    repository: github.com/ossf/security-baseline
+    leadership:
+      chairs: []
+    contact: {}
+committees:
+  - dir: committee-budget-and-finance
+    name: Budget and Finance
+    mission_statement: >
+      The Budget and Finance Committee oversees the financial management and budgeting for the OpenSSF.
+
+    label: budget-and-finance
+    leadership:
+      chairs: []
+    contact: {}
+  - dir: committee-marketing
+    name: Marketing
+    mission_statement: >
+      The Marketing Committee coordinates marketing activities and outreach for the OpenSSF.
+
+    label: marketing
+    leadership:
+      chairs: []
+    contact: {}
+  - dir: committee-planning-and-advisory
+    name: Planning and Advisory
+    mission_statement: >
+      The Planning and Advisory Committee provides strategic planning guidance for the OpenSSF.
+
+    label: planning-and-advisory
+    leadership:
+      chairs: []
+    contact: {}
+  - dir: committee-public-policy
+    name: Public Policy
+    mission_statement: >
+      The Public Policy Committee engages with public policy issues that affect open source software security.
+
+    label: public-policy
+    leadership:
+      chairs: []
+    contact: {}

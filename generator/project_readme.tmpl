@@ -1,0 +1,84 @@
+{{- template "header" }}
+# {{.Name}}
+{{ if .LifecycleStage }}
+**Lifecycle Stage: {{lifecycleEmoji .LifecycleStage}}**
+{{ end }}
+{{ .MissionStatement }}
+{{- if .CharterLink }}
+The [charter]({{.CharterLink}}) defines the scope and governance of the {{.Name}} project.
+{{ end }}
+{{- if .ReportsTo }}
+- **Reports to:** {{if eq .ReportsTo "tac"}}[Technical Advisory Council](https://github.com/ossf/tac){{else}}[{{.ReportsTo}}](../{{.ReportsTo}}/README.md){{end}}
+{{- end }}
+{{- if .Repository }}
+- **Repository:** [{{.Repository}}](https://{{.Repository}})
+{{- end }}
+{{- if .Website }}
+- **Website:** [{{.Website}}](https://{{.Website}})
+{{- end }}
+{{- if .StaffContact }}
+- **Staff Contact:** {{.StaffContact}}
+{{- end }}
+{{ if .Meetings -}}
+## Meetings
+
+{{- if .Contact.MailingList }}
+*Joining the [mailing list]({{.Contact.MailingList}}) for the group will typically add invites for the following meetings to your calendar.*
+{{- end }}
+
+{{- range .Meetings }}
+* {{.Description}}{{if .CalendarURL}} ([calendar]({{.CalendarURL}})){{end}}: [{{.Day}}s at {{.Time}} {{.TZ}}]({{.URL}}) ({{.Frequency}}). [Convert to your timezone](http://www.thetimezoneconverter.com/?t={{.Time | urlquery}}&tz={{.TZ | tzUrlEncode}}).
+{{- if .ArchiveURL }}
+  * [Meeting notes and Agenda]({{.ArchiveURL}}).
+{{- end }}
+{{- if .RecordingsURL }}
+  * [Meeting recordings]({{.RecordingsURL}}).
+{{- end }}
+{{- end }}
+
+{{- end }}
+{{- if .Leadership }}
+
+## Leadership
+{{- if .Leadership.Chairs }}
+
+### Chairs
+{{ range .Leadership.Chairs }}
+* {{.Name}} (**[@{{.GitHub}}](https://github.com/{{.GitHub}})**){{if .Company}}, {{.Company}}{{end}}
+{{- end }}
+{{- end }}
+{{- if .Leadership.TechnicalLeads }}
+
+### Technical Leads
+{{ range .Leadership.TechnicalLeads }}
+* {{.Name}} (**[@{{.GitHub}}](https://github.com/{{.GitHub}})**){{if .Company}}, {{.Company}}{{end}}
+{{- end }}
+{{- end }}
+{{- if .Leadership.EmeritusLeads }}
+
+## Emeritus Leads
+{{ range .Leadership.EmeritusLeads }}
+* {{.Name}} (**[@{{.GitHub}}](https://github.com/{{.GitHub}})**)
+{{- end }}
+{{- end }}
+{{- end }}
+
+## Contact
+{{- if .Contact.Slack }}
+- Slack: [#{{.Contact.Slack}}](https://openssf.slack.com/messages/{{.Contact.Slack}})
+{{- end }}
+{{- if .Contact.MailingList }}
+- [Mailing list]({{.Contact.MailingList}})
+{{- end }}
+{{- if .Label }}
+- [Open Community Issues/PRs](https://github.com/ossf/community/labels/project%2F{{.Label}})
+{{- end }}
+{{- if .Contact.GithubTeams }}
+- GitHub Teams:
+{{- range .Contact.GithubTeams }}
+    - [@ossf/{{.Name}}](https://github.com/orgs/ossf/teams/{{.Name}}) {{- if .Description }} - {{.Description}} {{- end}}
+{{- end }}
+{{- end }}
+{{- if .TACLiaison.Name }}
+- TAC Liaison: {{.TACLiaison.Name}} (**[@{{.TACLiaison.GitHub}}](https://github.com/{{.TACLiaison.GitHub}})**)
+{{- end }}
